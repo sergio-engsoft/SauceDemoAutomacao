@@ -1,4 +1,4 @@
-![CI](https://github.com/sergio-engsoft/SauceDemoAutomacao/actions/workflows/main.yml/badge.svg?branch=main)
+![CI](https://github.com/sergio-engsoft/SauceDemoAutomacao/actions/workflows/ci.yml/badge.svg?branch=main)
 ![Node.js](https://img.shields.io/badge/Node.js-18.x-green)
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ESM-yellow)
