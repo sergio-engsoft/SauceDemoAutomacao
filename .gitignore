@@ -1,0 +1,8 @@
+node_modules/
+playwright-report/
+.playwright/
+allure-report/
+allure-results/
+.env
+.vscode/
+.idea/
